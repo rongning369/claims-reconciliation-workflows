@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claims Reconciliation Workflows"
+  short_description: "Build and validate safe claims reconciliation systems"
+  default_prompt: "Use $claims-reconciliation-workflows to design or improve a secure claims reconciliation workflow."

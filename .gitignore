@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.db
+*.sqlite
+*.bak
+__pycache__/
+*.pyc
